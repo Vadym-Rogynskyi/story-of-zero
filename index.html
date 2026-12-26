@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Story of Zero</title>
+<meta name="description" content="Nothing took a very long time to invent. Write numbers the Babylonian, Roman, Maya and Indian way and feel what was missing.">
+<meta property="og:title" content="The Story of Zero">
+<meta property="og:description" content="Nothing took a very long time to invent. Write numbers the Babylonian, Roman, Maya and Indian way and feel what was missing.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/story-of-zero/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/story-of-zero/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F26B3A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="o"></div><h1>Nothing was hard to invent</h1></header><section class="wr"><h2>Write a number</h2><p style="max-width:56ch">Try one with a zero in the middle, like 3601 or 205. Then see who can write it, and who has to squint.</p><input id="n" inputmode="numeric" maxlength="5" value="3601" aria-label="Number"><div id="sy" aria-live="polite"></div></section><section class="bd"><h2>The empty column</h2><p style="max-width:58ch">On a counting board, nothing is easy: leave the column empty. The trouble starts when you write it down. Tap a column to add a stone. Then read the note left by a scribe with no symbol for “empty”.</p><div id="ab"></div><p id="an" style="font-size:28px" aria-live="polite"></p></section><section class="tl" aria-label="Timeline" tabindex="0"><article><div class="y">1800 BCE</div><p>Babylonian scribes count in sixties using two marks in wet clay. An empty place is just a gap. Whether the gap is there depends on the scribe’s mood.</p></article><article><div class="y">300 BCE</div><p>By around now they use two slanted wedges to mark an empty place inside a number. It is a comma for nothing, not yet a number you could add.</p></article><article><div class="y">36 BCE</div><p>In Mesoamerica the Long Count calendar needs every place filled. The earliest dates we have found are from about this time. The Maya later draw zero as a shell. Nobody across the ocean knows.</p></article><article><div class="y">628</div><p>In India, Brahmagupta writes rules for zero as if it were any other number. A number minus itself is zero. Zero added changes nothing. He also tries to divide by it, and gets into difficulty, like everyone since.</p></article><article><div class="y">800s</div><p>In Baghdad, al-Khwarizmi explains the Indian numerals. The Arabic word for empty, sifr, will become both “zero” and “cipher”.</p></article><article><div class="y">1202</div><p>Leonardo of Pisa, known as Fibonacci, learned the new numbers from merchants in North Africa. His book shows Europe nine figures and one sign, 0.</p></article><article><div class="y">1299</div><p>Florence’s guild of money changers forbids them in account books. One worry was fraud: a 0 is easy to turn into a 6 or a 9.</p></article><article><div class="y">Today</div><p>Everything on this screen is made of two symbols. One of them is this one.</p></article></section><section class="dv"><div><h2>Do not divide by it</h2><p>Share twelve cakes among fewer and fewer people. At two people, six each. At one, twelve. At half a person, which is rude, twenty-four. Keep going.</p><input type="range" id="d" min="-100" max="100" value="60" aria-label="Divide by"><p id="dt" aria-live="polite"></p></div><svg id="dg" viewBox="0 0 700 460" role="img" aria-label="Graph of twelve divided by x"></svg></section><footer>Dates for early zeros are approximate and still argued about. The Bakhshali manuscript, which uses dots for zero, has pages carbon-dated centuries apart. Accounts of the Florentine rule differ on the exact reason for it.</footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
